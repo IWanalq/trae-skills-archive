@@ -1,0 +1,27 @@
+{
+  "disabledSkills": [],
+  "builtinSkillStatus": {
+    "TRAE-dynamic-ui": false
+  },
+  "managedSkills": {
+    "webapp-testing": "marketplace",
+    "security-best-practices": "marketplace",
+    "agent-browser": "marketplace",
+    "brand-guidelines": "marketplace",
+    "web-artifacts-builder": "marketplace",
+    "doc-coauthoring": "marketplace",
+    "react-native-skills": "marketplace",
+    "frontend-design": "marketplace",
+    "theme-factory": "marketplace",
+    "chart-visualization": "marketplace",
+    "algorithmic-art": "marketplace",
+    "data-analysis": "marketplace",
+    "git-commit": "marketplace",
+    "writing-plans": "marketplace",
+    "hyperframes-media": "marketplace",
+    "hyperframes": "marketplace",
+    "shadcn": "marketplace",
+    "web-design-guidelines": "marketplace",
+    "frontend-skill": "marketplace"
+  }
+}
